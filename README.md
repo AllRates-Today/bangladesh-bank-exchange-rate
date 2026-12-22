@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Bangladesh Bank — 23 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by Bangladesh Bank — 23 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | BDT | buy | 80.7371 |
-| AUD | BDT | sell | 80.7496 |
-| BDT | LKR | buy | 2.666 |
-| BDT | LKR | sell | 2.6676 |
-| CAD | BDT | buy | 86.6473 |
-| CAD | BDT | sell | 86.6533 |
-| CNH | BDT | buy | 18.6179 |
-| CNH | BDT | sell | 18.6234 |
-| EUR | BDT | buy | 133.2912 |
-| EUR | BDT | sell | 133.3162 |
+| AUD | BDT | buy | 81.0995 |
+| AUD | BDT | sell | 81.1245 |
+| BDT | LKR | buy | 2.6664 |
+| BDT | LKR | sell | 2.6672 |
+| CAD | BDT | buy | 86.9366 |
+| CAD | BDT | sell | 86.9668 |
+| CNH | BDT | buy | 18.6279 |
+| CNH | BDT | sell | 18.6287 |
+| EUR | BDT | buy | 133.6911 |
+| EUR | BDT | sell | 133.7411 |
 | GBP | BDT | buy | 159.612 |
-| GBP | BDT | sell | 159.6245 |
-| INR | BDT | buy | 1.3538 |
-| INR | BDT | sell | 1.354 |
-| JPY | BDT | buy | 0.7724 |
-| JPY | BDT | sell | 0.7725 |
-| SEK | BDT | buy | 11.8544 |
-| SEK | BDT | sell | 11.8578 |
-| SGD | BDT | buy | 95.9098 |
-| SGD | BDT | sell | 95.9613 |
+| GBP | BDT | sell | 159.6495 |
+| INR | BDT | buy | 1.3529 |
+| INR | BDT | sell | 1.353 |
+| JPY | BDT | buy | 0.7731 |
+| JPY | BDT | sell | 0.7732 |
+| SEK | BDT | buy | 11.8936 |
+| SEK | BDT | sell | 11.8962 |
+| SGD | BDT | buy | 96.0646 |
+| SGD | BDT | sell | 96.072 |
 | USD | BDT | buy | 124.98 |
 | USD | BDT | reference | 124.98 |
 | USD | BDT | sell | 124.98 |
